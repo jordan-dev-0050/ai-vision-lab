@@ -4,6 +4,10 @@ A browser-based computer vision playground for exploring real-time perception, g
 
 AI Vision Lab 是一個電腦視覺實驗專案，從即時手部追蹤出發，探索 AI 模型、前端視覺化與設備整合的應用。
 
+## Live Demo
+
+**[Launch AI Vision Lab](https://jordan-dev-0050.github.io/ai-vision-lab/)** — Try real-time hand tracking directly in your browser. Click 開啟鏡頭 (Start camera) and grant camera permission. No installation or API key is required.
+
 ## Current demo — Real-time hand tracking
 
 - Webcam-based detection of up to two hands.
